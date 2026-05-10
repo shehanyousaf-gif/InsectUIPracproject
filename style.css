@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+    background-image: url(beetle.png);
+    background-size: cover;
+    background-position: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+nav{
+    height: 10vh;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+
+#searchbar{
+    height: 40px;
+    width: 250px;
+    border-radius: 20px;
+    border: none;
+    padding: 0 10px;
+    background-color: #99999972;
+    display: flex;
+    align-items: center ;
+    gap: 30px;
+}
+
+#navleft {
+    width: 35%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+#navright {
+    width: 37%;
+}
+
+#navright ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    list-style: none;
+}
+
+#navright ul li{
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+#navright ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+#navright ul li a:hover {
+    color: #B91C19;
+    transition: all ease 0.3s;
+    padding: 2px 6px;
+    background-color: #fff;
+    border-radius: 50px;
+}
+
+
+main {
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+main #left {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    /* position: relative; */
+}
+
+
+main #left h2 {
+    font-size: 60px;
+    color: #000;
+    position: absolute;
+    top: 48%;
+    left: 0%;
+    transform: rotate(-90deg);
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+}
+
+#boxes{
+    margin-left: 90px;
+    margin-top: 20px;
+}
+
+.box{
+    height: 70px;
+    width: 180px;
+    /* background-color: #000; */
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: #000;
+    border-bottom: 1px solid #dadada;
+    padding-top: 20px;
+}
+
+.box h4{
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #333;
+}
+
+.box p{
+    font-size: 12px;
+    color: #000;
+    padding-left: 10px;
+}
+
+
+
+.dotdiv{
+    background-color: #B91C19;
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+}
+
+
